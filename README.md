@@ -1,5 +1,5 @@
 # Sunny Times Logistics
-
+![Application schema](docs/screenshots/Schema.png)
 ![Shipment Management](docs/screenshots/manage-shipment.png)
 
 A microservice-based logistics application for shipment requests and processing, user and driver management, and vehicle tracking. The project includes Spring Boot services, an Angular frontend, and a Docker Compose setup for local use.
